@@ -1,4 +1,4 @@
-`<p>Businesses often rent warehouses for temporary use. They may also have private offices and locations which they want to see only on their map. In this post we are going to find out how to do exactly that.<!--more--> After discussing Truck routing in the previous blog, let us explore the <a href="https://developer.here.com/documentation/custom-location/topics/what-is.html">Custom Location API</a>, one of the HERE Fleet Telematics APIs.</p>
+<p>Businesses often rent warehouses for temporary use. They may also have private offices and locations which they want to see only on their map. In this post we are going to find out how to do exactly that.<!--more--> After discussing Truck routing in the previous blog, let us explore the <a href="https://developer.here.com/documentation/custom-location/topics/what-is.html">Custom Location API</a>, one of the HERE Fleet Telematics APIs.</p>
 <h2>What are custom locations?</h2>
 <p>Any locations that you want visible only on your private edition of the map, can be a custom location. These locations can be in the form of points- exact location of a place, polyline- a private road or polygons- shape of an area like a parking lot. In this example, I am considering exact locations of warehouses (Points) that your trucks will be delivering goods to.</p>
 <h2>How do these locations get added to the map?</h2>
@@ -110,4 +110,4 @@ function addURLParam(url, name, value){
 <p>The body will be same as above and the .wkt file will contain all the fields of the entry in the layer including the content to be changed. For deleting an entry in a layer, you will need the geometry id and running the following command with the body as the .wkt file containing all the fields in that entry will do the work.</p>
 <pre><code>https://cle.api.here.com/2/layers/modify.json?app_id={{app_id}}&amp;app_code={{app_code}}&amp;action=delete&amp;layer_id=WAREHOUSES_DIST_3&amp;geometry_id=38</code></pre>
 <h2>What next?</h2>
-<p>In the next blog post, we will discuss how to use these layers to find places in your custom layer inside a given radius, in a bounding box and along a route. Meanwhile, happy coding!</p>`
+<p>In the next blog post, we will discuss how to use these layers to find places in your custom layer inside a given radius, in a bounding box and along a route. Meanwhile, happy coding!</p>
